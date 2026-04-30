@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>GraphScore Report</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+    main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+    }
+    p {
+      margin: 0 0 20px;
+      color: #475569;
+    }
+    svg {
+      width: 100%;
+      height: auto;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+    }
+    .node rect {
+      fill: #f8fafc;
+      stroke: #334155;
+      stroke-width: 1.4;
+    }
+    .node text {
+      fill: #334155;
+      font-size: 12px;
+    }
+    .node .name {
+      fill: #0f172a;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .edge-label {
+      fill: #1e3a8a;
+      font-size: 13px;
+      font-weight: 700;
+      paint-order: stroke;
+      stroke: white;
+      stroke-width: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>GraphScore Report</h1>
+    <p>Nodes are teams. Directed edges point from winner to loser. Edge labels are win counts.</p>
+    <svg viewBox="0 0 1180 1038" role="img" aria-label="GraphScore directed wins graph">
+      <defs>
+        <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3"
+          orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L0,6 L9,3 z" fill="#2563eb" />
+        </marker>
+      </defs>
+      <line x1="1130" y1="290" x2="50" y2="176" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="590.0" y="225.0" class="edge-label">1</text><line x1="1130" y1="290" x2="870" y2="376" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="1000.0" y="325.0" class="edge-label">1</text><line x1="310" y1="576" x2="50" y2="662" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="180.0" y="611.0" class="edge-label">1</text><line x1="1130" y1="462" x2="50" y2="90" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="590.0" y="268.0" class="edge-label">1</text><line x1="310" y1="90" x2="50" y2="176" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="180.0" y="125.0" class="edge-label">1</text><line x1="1130" y1="776" x2="50" y2="576" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="590.0" y="668.0" class="edge-label">1</text><line x1="1130" y1="862" x2="870" y2="776" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="1000.0" y="811.0" class="edge-label">1</text><line x1="1130" y1="862" x2="870" y2="948" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="1000.0" y="897.0" class="edge-label">1</text><line x1="310" y1="662" x2="870" y2="862" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="590.0" y="754.0" class="edge-label">1</text><line x1="1130" y1="376" x2="870" y2="462" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="1000.0" y="411.0" class="edge-label">1</text><line x1="1130" y1="948" x2="870" y2="776" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)" /><text x="1000.0" y="854.0" class="edge-label">1</text>
+      <g class="node" transform="translate(870, 340)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">New York Yankees</text><text x="14" y="45">American League East</text><text x="14" y="62">Standing: 2 | baseball</text></g><g class="node" transform="translate(870, 426)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">Boston Red Sox</text><text x="14" y="45">American League East</text><text x="14" y="62">Standing: 4 | baseball</text></g><g class="node" transform="translate(870, 254)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">Baltimore Orioles</text><text x="14" y="45">American League East</text><text x="14" y="62">Standing: 1 | baseball</text></g><g class="node" transform="translate(50, 54)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">Cleveland Guardians</text><text x="14" y="45">American League Central</text><text x="14" y="62">Standing: 1 | baseball</text></g><g class="node" transform="translate(50, 140)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">Minnesota Twins</text><text x="14" y="45">American League Central</text><text x="14" y="62">Standing: 3 | baseball</text></g><g class="node" transform="translate(870, 826)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">Los Angeles Lakers</text><text x="14" y="45">Pacific</text><text x="14" y="62">Standing: 3 | basketball</text></g><g class="node" transform="translate(870, 740)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">Golden State Warriors</text><text x="14" y="45">Pacific</text><text x="14" y="62">Standing: 2 | basketball</text></g><g class="node" transform="translate(870, 912)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">Phoenix Suns</text><text x="14" y="45">Pacific</text><text x="14" y="62">Standing: 4 | basketball</text></g><g class="node" transform="translate(50, 540)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">Boston Celtics</text><text x="14" y="45">Atlantic</text><text x="14" y="62">Standing: 1 | basketball</text></g><g class="node" transform="translate(50, 626)"><rect width="260" height="72" rx="8" /><text x="14" y="24" class="name">New York Knicks</text><text x="14" y="45">Atlantic</text><text x="14" y="62">Standing: 2 | basketball</text></g>
+    </svg>
+  </main>
+</body>
+</html>

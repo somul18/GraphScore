@@ -1,0 +1,26 @@
+digraph GraphScore {
+  graph [label="GraphScore", labelloc="t", rankdir="LR"];
+  node [shape=box, style="rounded,filled", fillcolor="#f8fafc", color="#334155"];
+  edge [color="#2563eb", fontcolor="#1e3a8a"];
+  "New York Yankees" [label="New York Yankees\\nAmerican League East\\nStanding: 2", tooltip="baseball"];
+  "Boston Red Sox" [label="Boston Red Sox\\nAmerican League East\\nStanding: 4", tooltip="baseball"];
+  "Baltimore Orioles" [label="Baltimore Orioles\\nAmerican League East\\nStanding: 1", tooltip="baseball"];
+  "Cleveland Guardians" [label="Cleveland Guardians\\nAmerican League Central\\nStanding: 1", tooltip="baseball"];
+  "Minnesota Twins" [label="Minnesota Twins\\nAmerican League Central\\nStanding: 3", tooltip="baseball"];
+  "Los Angeles Lakers" [label="Los Angeles Lakers\\nPacific\\nStanding: 3", tooltip="basketball"];
+  "Golden State Warriors" [label="Golden State Warriors\\nPacific\\nStanding: 2", tooltip="basketball"];
+  "Phoenix Suns" [label="Phoenix Suns\\nPacific\\nStanding: 4", tooltip="basketball"];
+  "Boston Celtics" [label="Boston Celtics\\nAtlantic\\nStanding: 1", tooltip="basketball"];
+  "New York Knicks" [label="New York Knicks\\nAtlantic\\nStanding: 2", tooltip="basketball"];
+  "Baltimore Orioles" -> "Minnesota Twins" [label="1", weight="1", wins="1"];
+  "Baltimore Orioles" -> "New York Yankees" [label="1", weight="1", wins="1"];
+  "Boston Celtics" -> "New York Knicks" [label="1", weight="1", wins="1"];
+  "Boston Red Sox" -> "Cleveland Guardians" [label="1", weight="1", wins="1"];
+  "Cleveland Guardians" -> "Minnesota Twins" [label="1", weight="1", wins="1"];
+  "Golden State Warriors" -> "Boston Celtics" [label="1", weight="1", wins="1"];
+  "Los Angeles Lakers" -> "Golden State Warriors" [label="1", weight="1", wins="1"];
+  "Los Angeles Lakers" -> "Phoenix Suns" [label="1", weight="1", wins="1"];
+  "New York Knicks" -> "Los Angeles Lakers" [label="1", weight="1", wins="1"];
+  "New York Yankees" -> "Boston Red Sox" [label="1", weight="1", wins="1"];
+  "Phoenix Suns" -> "Golden State Warriors" [label="1", weight="1", wins="1"];
+}
